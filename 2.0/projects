@@ -1,0 +1,23 @@
+{
+ "size": 1,
+ "limit": 25,
+ "isLastPage": true,
+ "values": [
+  {
+   "key": "RDP",
+   "id": 900001,
+   "name": "RadarPocProject",
+   "description": "poc",
+   "public": false,
+   "type": "NORMAL",
+   "links": {
+    "self": [
+     {
+      "href": "http://example.com/projects/RDP"
+     }
+    ]
+   }
+  }
+ ],
+ "start": 0
+}
